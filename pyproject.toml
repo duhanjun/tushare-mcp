@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tushare-mcp-http"
+version = "0.1.0"
+description = "Tushare MCP Server with HTTP transport for financial data"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Your Name", email = "your@email.com"}
+]
+keywords = ["tushare", "mcp", "financial", "stock", "http"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "fastmcp>=2.3.0",
+    "tushare>=1.4.0",
+    "pandas>=2.0.0",
+    "uvicorn>=0.30.0",
+    "starlette>=0.37.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "twine",
+]
+
+[project.scripts]
+tushare-mcp-http = "tushare_mcp_http.server:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/tushare-mcp-http"
+Documentation = "https://github.com/yourusername/tushare-mcp-http#readme"
+Repository = "https://github.com/yourusername/tushare-mcp-http"
+Issues = "https://github.com/yourusername/tushare-mcp-http/issues"
+
+[tool.setuptools.package-data]
+tushare_mcp_http = ["py.typed"]
