@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tushare-mcp-http"
-version = "0.1.0"
+version = "0.1.1"
 description = "Tushare MCP Server with HTTP transport for financial data"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Your Name", email = "your@email.com"}
+    {name = "HanjunDu", email = "hanjun.du@outlook.com"}
 ]
 keywords = ["tushare", "mcp", "financial", "stock", "http"]
 classifiers = [
@@ -44,10 +44,13 @@ dev = [
 tushare-mcp-http = "tushare_mcp_http.server:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/tushare-mcp-http"
-Documentation = "https://github.com/yourusername/tushare-mcp-http#readme"
-Repository = "https://github.com/yourusername/tushare-mcp-http"
-Issues = "https://github.com/yourusername/tushare-mcp-http/issues"
+Homepage = "https://github.com/duhanjun/tushare-mcp-http"
+Documentation = "https://github.com/duhanjun/tushare-mcp-http#readme"
+Repository = "https://github.com/duhanjun/tushare-mcp-http"
+Issues = "https://github.com/duhanjun/tushare-mcp-http/issues"
 
 [tool.setuptools.package-data]
 tushare_mcp_http = ["py.typed"]
+
+[tool.setuptools]
+packages = ["tushare_mcp_http"]

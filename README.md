@@ -47,14 +47,16 @@ tushare-mcp-http/
 
 ### 通过 pip 安装
 
+**Linux/macOS/Windows PowerShell/Windows CMD:**
 ```bash
 pip install tushare-mcp-http
 ```
 
 ### 从源码安装
 
+**Linux/macOS/Windows PowerShell/Windows CMD:**
 ```bash
-git clone https://github.com/yourusername/tushare-mcp-http.git
+git clone https://github.com/duhanjun/tushare-mcp-http.git
 cd tushare-mcp-http
 pip install -e .
 ```
@@ -80,41 +82,81 @@ set TUSHARE_TOKEN=your_token_here
 
 ### 3. 认证配置（可选）
 
-服务器默认启用 API Key 认证，启动时会自动生成一个随机 API Key。
+服务器默认启用 API Key 认证，未自定义 API Key 时，启动时会自动生成一个随机 API Key。
 
+**自定义 API Key（推荐）:**
+
+**Linux/macOS:**
 ```bash
-# 自定义 API Key（推荐）
 export MCP_API_KEY="your_secure_api_key_here"
+```
 
-# Windows PowerShell
+**Windows PowerShell:**
+```powershell
 $env:MCP_API_KEY = "your_api_key_here"
+```
 
-# Windows CMD
+**Windows CMD:**
+```cmd
 set MCP_API_KEY=your_api_key_here
+```
 
-# 禁用认证（不推荐，仅限内网测试）
+**禁用认证（不推荐，仅限内网测试）:**
+
+**Linux/macOS:**
+```bash
 export MCP_AUTH_ENABLED=false
+```
 
-# Windows PowerShell
+**Windows PowerShell:**
+```powershell
 $env:MCP_AUTH_ENABLED = "false"
+```
 
-# Windows CMD
+**Windows CMD:**
+```cmd
 set MCP_AUTH_ENABLED=false
 ```
 
-### 4. 其他可选配置
+### 4. 其他配置（可选）
 
+**Linux/macOS:**
 ```bash
 export MCP_HOST=0.0.0.0      # 服务地址，默认 0.0.0.0
 export MCP_PORT=8000          # 服务端口，默认 8000
 export MCP_PATH=/mcp          # 服务路径，默认 /mcp
 ```
 
+**Windows PowerShell:**
+```powershell
+$env:MCP_HOST = "0.0.0.0"    # 服务地址，默认 0.0.0.0
+$env:MCP_PORT = "8000"       # 服务端口，默认 8000
+$env:MCP_PATH = "/mcp"       # 服务路径，默认 /mcp
+```
+
+**Windows CMD:**
+```cmd
+set MCP_HOST=0.0.0.0         # 服务地址，默认 0.0.0.0
+set MCP_PORT=8000            # 服务端口，默认 8000
+set MCP_PATH=/mcp            # 服务路径，默认 /mcp
+```
+
 ## 使用方法
 
 ### 启动服务器
 
+**Linux/macOS:**
 ```bash
+tushare-mcp-http
+```
+
+**Windows PowerShell:**
+```powershell
+tushare-mcp-http
+```
+
+**Windows CMD:**
+```cmd
 tushare-mcp-http
 ```
 
@@ -330,7 +372,7 @@ API Key: xxxxxxxx...xxxx
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/tushare-mcp-http.git
+git clone https://github.com/duhanjun/tushare-mcp-http.git
 cd tushare-mcp-http
 
 # 安装开发依赖
@@ -379,7 +421,6 @@ MIT License
 ## 注意事项
 
 - 本项目仅供学习和研究使用
-- 使用时请遵守 [Tushare 使用条款](https://tushare.pro/document/1?doc_id=290)
 - API 调用有频率限制，请合理使用
 - 数据来源于 Tushare，请勿用于商业用途
 
