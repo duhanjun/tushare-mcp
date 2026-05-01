@@ -34,14 +34,22 @@ dependencies = [
     "starlette>=0.37.0",
 ]
 
+[project.scripts]
+tushare-mcp-http = "tushare_mcp_http.server:main"
+
 [project.optional-dependencies]
 dev = [
     "build",
     "twine",
+    "uv",
 ]
 
-[project.scripts]
-tushare-mcp-http = "tushare_mcp_http.server:main"
+[tool.mcp]
+name = "tushare-mcp-http"
+description = "Tushare MCP Server with HTTP transport for financial data"
+version = "0.1.1"
+command = "uvx"
+args = "--from tushare-mcp-http tushare-mcp-http"
 
 [project.urls]
 Homepage = "https://github.com/duhanjun/tushare-mcp-http"
@@ -53,4 +61,4 @@ Issues = "https://github.com/duhanjun/tushare-mcp-http/issues"
 tushare_mcp_http = ["py.typed"]
 
 [tool.setuptools]
-packages = ["tushare_mcp_http"]
+packages = ["tushare_mcp_http", "tushare_mcp_http.tools"]
